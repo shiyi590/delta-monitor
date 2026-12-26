@@ -1,0 +1,5 @@
+requests>=2.28
+beautifulsoup4>=4.11
+pycryptodome>=3.19
+openpyxl>=3.1
+# playwright 仅本地常驻 Edge 取 kdocs 表格时需要；云端 Actions 无浏览器环境，脚本会自动降级，可不装
